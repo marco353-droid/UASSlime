@@ -1,1 +1,1 @@
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/0e2940cd-c4c9-4305-9850-b73fb9d6a1a5" />
+<img width="700" height="555" alt="Sampe_kerasukan_gitu_lhoo_ya" src="https://github.com/user-attachments/assets/eed0c61e-a5f1-4c30-9029-85097aa02214" />
